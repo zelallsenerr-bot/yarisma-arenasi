@@ -23,3 +23,5 @@
 .final-turn585,.final-note585{text-align:center}
 .final-turn585{margin:6px 0 14px;color:#9af5d6;font-size:clamp(1.1rem,4vw,1.5rem)}
 .final585 .pass{margin:8px auto 12px;min-height:44px}
+
+.turn-summary606{padding:12px 16px;border:1px solid #71ebce;border-radius:10px;color:#d4fff2;line-height:1.6}.clue-top .turn,.clue-top .bot{font-size:14px;font-weight:800}.clue-prompt{font-size:clamp(15px,2.4vw,20px)!important;line-height:1.55;overflow-wrap:anywhere;max-height:none}.clue-frame,.answer-zone,.answer-form{min-width:0}.answer-form{flex-wrap:wrap}.answer-input{min-width:0;flex:1 1 160px}.answer-form button{min-height:44px}@media(max-width:760px){.clue-picture.text{height:auto;min-height:90px;padding:16px}.clue-picture.text h1{font-size:clamp(18px,4.8vw,24px);overflow-wrap:anywhere}.clue-top{flex-wrap:wrap;gap:8px}.clue-top .turn,.clue-top .bot{font-size:13px}}

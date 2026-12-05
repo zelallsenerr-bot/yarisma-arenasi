@@ -17,3 +17,5 @@
  .ring-question590 button,.ring-question590 input{min-height:44px}
 }
 @media(prefers-reduced-motion:reduce){#app .node.active{animation:none}}
+
+.active-letter606{display:inline-grid;place-items:center;min-width:56px;min-height:56px;font-size:32px;font-weight:800;border:2px solid #f0ca83;border-radius:14px;color:#ffe2a0;margin-bottom:12px}.pass-shortcuts606{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.pass-shortcuts606 button{min-width:44px;min-height:44px;padding:8px;color:#ffe2a0;border:1px solid #e1bd67}.node.active{outline:3px solid #fff;outline-offset:3px;z-index:2}

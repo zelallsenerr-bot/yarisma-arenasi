@@ -41,7 +41,22 @@ function guideDeal(state, view) {
   else lock.parentElement.before(guide);
 }
 
-function update(){const s=window.Retro400BTest?.state;let current=app.querySelector('.deal-platform-v67');if(!s||app.querySelector('.hero400')){if(current)current.remove();signature='';return}guideDeal(s,app.querySelector('#view'));const sig=JSON.stringify(s.players.map(p=>p.name));if(current&&sig===signature)return;signature=sig;
+function dealSummary606(state, view) {
+ if (!view || !['negotiate','end'].includes(state.phase)) return;
+ let summary=view.querySelector('.deal-summary606');
+ if(!summary){summary=document.createElement('section');summary.className='deal-summary606';summary.setAttribute('aria-label','Kasa ve paylaşım özeti');view.prepend(summary);}
+ const money=n=>Math.round(n||0).toLocaleString('tr-TR')+' TL';
+ const available=Math.max(0,(state.finalBank||0)*(state.left||0)/60);
+ const text=state.phase==='end'
+  ?'Başlangıç kasası: '+money(state.finalBank||state.cash)+' · Senin kazancın: '+money(state.payout)+' · '+(state.payout>0?'Anlaşma sağlandı.':'Paylaşım tamamlanamadı.')
+  :'Başlangıç kasası: '+money(state.finalBank)+' · Şu an paylaşılabilir: '+money(available)+' · Sürede eriyen: '+money((state.finalBank||0)-available);
+ if(summary.textContent!==text)summary.textContent=text;
+ if(state.phase==='negotiate'){
+  const offers=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+  offers.forEach((shares,i)=>{const button=view.querySelector('#offer'+i);if(!button)return;let amount=button.querySelector('.deal-amount606');if(!amount){amount=document.createElement('small');amount.className='deal-amount606';button.append(amount);}const label=shares.map((part,j)=>(j===0?'Sen':state.players[j].name)+': '+money(available*[.6,.3,.1][part])).join(' · ');if(amount.textContent!==label)amount.textContent=label;});
+ }
+}
+function update(){const s=window.Retro400BTest?.state;let current=app.querySelector('.deal-platform-v67');if(!s||app.querySelector('.hero400')){if(current)current.remove();signature='';return}dealSummary606(s,app.querySelector('#view'));guideDeal(s,app.querySelector('#view'));const sig=JSON.stringify(s.players.map(p=>p.name));if(current&&sig===signature)return;signature=sig;
 const stage=document.createElement('section');stage.className='deal-platform-v67';stage.setAttribute('aria-label','Anlaşma stüdyosu: üç yarışmacı ortak yeşil ışıklı masa çevresinde');const title=document.createElement('h2');title.textContent='ANLAŞMA';stage.append(title);
 const people=document.createElement('div');people.className='deal-people-v67';s.players.forEach((p,i)=>{const person=document.createElement('div');person.className='deal-person-v67 person-'+i;person.innerHTML=window.ArenaHumans435?.person({id:p.id,name:p.name,player:i===0,gender:i%2?'female':'male'},i)||'';const label=document.createElement('strong');label.textContent=p.name;person.append(label);people.append(person)});stage.append(people);
 const desk=document.createElement('div');desk.className='deal-desk-v67';const button=document.createElement('div');button.className='deal-button-v67';button.setAttribute('aria-hidden','true');desk.append(button);const panels=document.createElement('div');panels.className='deal-panels-v67';s.players.forEach(p=>{const panel=document.createElement('div');const name=document.createElement('strong');name.textContent=p.name;const symbol=document.createElement('span');symbol.textContent='ANLAŞMA';panel.append(name,symbol);panels.append(panel)});desk.append(panels);stage.append(desk);

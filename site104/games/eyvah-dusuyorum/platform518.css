@@ -24,3 +24,5 @@ body[data-game="eyvah-dusuyorum"] #app .oval516 .eyvah-host516>strong{left:var(-
 #app .pass366{min-height:44px}
 @media(max-width:480px){#app .number-picker582{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+
+.pod366.chosen366{outline:3px solid #ffe080;outline-offset:4px;filter:drop-shadow(0 0 10px #ffd34f)}.answer-feedback606{padding:16px;border:2px solid #ffe080;border-radius:12px;background:#202139;color:#fff;font-size:20px;line-height:1.5}

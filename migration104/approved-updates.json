@@ -50,9 +50,9 @@
     "reason": "Improve Family Feud buzzer and current answer turn display"
   },
   "games/alan-hakimi/index.html": {
-    "sha": "5b629e6dff0fcc8221b01e04e8d86048b7df02bb",
+    "sha": "67aea232781838d8e9c19a5398239752f799d99c",
     "size": 5745,
-    "reason": "Add a timed three-contestant Alan final with unique questions"
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/altin-petek/index.html": {
     "sha": "85e0fb30cf0eab5ab1650620b86ba18a842e9ff3",
@@ -70,9 +70,9 @@
     "reason": "Game-specific usability: family answer/replay/timing, optional quick boxes, automatic camera, duel feedback, editorial wording and isolated practice"
   },
   "games/anlasma/index.html": {
-    "sha": "afa0840bfed2a01f6abbd65344fe89724cea27d6",
+    "sha": "f2bc4a67e515492379a32937dfef0663e619d253",
     "size": 5331,
-    "reason": "Clarify consensus and share negotiation in Anlaşma"
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/arkandayiz/index.html": {
     "sha": "f3ced5c7fc00385925a6bb97118096614e7b7902",
@@ -140,9 +140,9 @@
     "reason": "Game-specific usability: family answer/replay/timing, optional quick boxes, automatic camera, duel feedback, editorial wording and isolated practice"
   },
   "games/eyvah-dusuyorum/index.html": {
-    "sha": "e69c5db3333929576fbc3a4ee6564126307c2f16",
+    "sha": "c120cd42b7b6e52023a15c9245134e07c2ada17f",
     "size": 6409,
-    "reason": "Refresh Eyvah and Kutu scenes and extend Turkish family video questions"
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/gel-hemserim/index.html": {
     "sha": "e608d4b5c7b6f60e8c4999d96831972c113da40d",
@@ -170,9 +170,9 @@
     "reason": "Game-specific usability: family answer/replay/timing, optional quick boxes, automatic camera, duel feedback, editorial wording and isolated practice"
   },
   "games/harf-cemberi/index.html": {
-    "sha": "199ea007530330fbac427f622b420f26e6349ef1",
+    "sha": "8500fd92be46b8a54c705cd583eeb6502708daac",
     "size": 5490,
-    "reason": "Improve mobile Harf Çemberi controls and letter status visibility"
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/hepsi-benim/index.html": {
     "sha": "194781311060ce90db8d8efac1fde892c39b165b",
@@ -260,9 +260,9 @@
     "reason": "Game-specific usability: family answer/replay/timing, optional quick boxes, automatic camera, duel feedback, editorial wording and isolated practice"
   },
   "games/milyoner-aile/index.html": {
-    "sha": "c44b08c25432958a092b4fcbf1aa525150b65e16",
+    "sha": "454b9116e471da28348a4d782b73e4a5b5c652b4",
     "size": 5999,
-    "reason": "Refresh Eyvah and Kutu scenes and extend Turkish family video questions"
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/milyonluk-resim/index.html": {
     "sha": "4b10d41f2b070347420a563da74ece1d4c6ef19a",
@@ -425,9 +425,9 @@
     "reason": "Private player reports, accurate local multiplayer labels, saved-game shortcuts, profile usability, contextual setup and backup reminder"
   },
   "games/eyvah-dusuyorum/knowledge516.js": {
-    "sha": "08b21f78e3ee6771a2e661a7c686bc5cee3b3b6e",
-    "size": 30338,
-    "reason": "Refresh Eyvah and Kutu scenes and extend Turkish family video questions"
+    "sha": "bc9730ab04b93a7c078b658e209a7cd410a2d929",
+    "size": 30877,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/kutu-karari/app.js": {
     "sha": "46ea9e1b4da2a04f45daca8762e4e0226e186b17",
@@ -435,9 +435,9 @@
     "reason": "Refresh Eyvah and Kutu scenes and extend Turkish family video questions"
   },
   "games/milyoner-aile/app.js": {
-    "sha": "0d8d215f45d25b505b7a09b58bae2bb71669d9ff",
-    "size": 20141,
-    "reason": "Simplify mobile play modes and recover from slow game or video loads"
+    "sha": "f7b892625020793df47db3fbc56fa8bb3ea09bb4",
+    "size": 20751,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/milyoner-aile/engine.js": {
     "sha": "1f951f59a7c44a0be13ba6ef06ea5343f5b86849",
@@ -480,9 +480,9 @@
     "reason": "Refresh Eyvah and Kutu scenes and extend Turkish family video questions"
   },
   "games/eyvah-dusuyorum/platform518.css": {
-    "sha": "b4ecbc4ce2e797693eb7d9e61d58acbb865af983",
-    "size": 2692,
-    "reason": "Refresh Eyvah and Kutu scenes and extend Turkish family video questions"
+    "sha": "4443241cecfa5c7664187305dbb64dcda6b81d66",
+    "size": 2932,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/kutu-karari/style.css": {
     "sha": "138b78799e18390014f81f8718550526ccd51a4b",
@@ -525,9 +525,9 @@
     "reason": "Improve Family Feud buzzer and current answer turn display"
   },
   "games/alan-hakimi/app.js": {
-    "sha": "7e9972416795ef270b24eb767ed895b119680605",
-    "size": 36084,
-    "reason": "Add a timed three-contestant Alan final with unique questions"
+    "sha": "c7fa078036afb3bc1fd2110b832a0c0dada67d4f",
+    "size": 36326,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/alan-hakimi/engine.js": {
     "sha": "acc8b04e1c4d8def95b4c7054c92e785293d9baf",
@@ -535,9 +535,9 @@
     "reason": "Add a timed three-contestant Alan final with unique questions"
   },
   "games/alan-hakimi/style.css": {
-    "sha": "8dc4cc39c4dc7b416dd6a9581d8e06e0452e0202",
-    "size": 29920,
-    "reason": "Add a timed three-contestant Alan final with unique questions"
+    "sha": "6a4b9b075bd31b7c689160d8202bffb67d659dfd",
+    "size": 30602,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/beyazla-joker/app.js": {
     "sha": "fc5ada450351b7de6529ab96c09d2d6f7b0785e2",
@@ -590,14 +590,14 @@
     "reason": "Keep supporter opinions visible and prioritize Arkandayız questions on phones"
   },
   "games/harf-cemberi/style.css": {
-    "sha": "2b90696a66fa93743ae0f5c3ab3bc835af2a47ab",
-    "size": 10022,
-    "reason": "Improve mobile Harf Çemberi controls and letter status visibility"
+    "sha": "a6b944d6173afdcd205cea13e6bc6dd2fee36dbc",
+    "size": 10462,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/harf-cemberi/app.js": {
-    "sha": "8e07f8308087dadc7361503ae94871b3bee631f8",
-    "size": 13536,
-    "reason": "Improve mobile Harf Çemberi controls and letter status visibility"
+    "sha": "81742b93a99f4d1b9d226bf5abc2291483e2956a",
+    "size": 14311,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "assets/covers400/anlasma.webp": {
     "sha": "0834583e70653090bc3b443f858866a0ab266486",
@@ -615,14 +615,14 @@
     "reason": "Show a styled game title when a gallery cover cannot load"
   },
   "games/anlasma/platform.js": {
-    "sha": "d164ed79b2400de916a62b2fad6dec0a926429ee",
-    "size": 4115,
-    "reason": "Clarify consensus and share negotiation in Anlaşma"
+    "sha": "677639ecb5ce5dd556079096a7c7c8da1820ee94",
+    "size": 5600,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/anlasma/platform.css": {
-    "sha": "5e1571c5e31372722b25332e621a6d7243243ba8",
-    "size": 5294,
-    "reason": "Clarify consensus and share negotiation in Anlaşma"
+    "sha": "2a9ecded986e206bc298cfb8267f6f957491d860",
+    "size": 5563,
+    "reason": "Reviewed five-game improvements: live deal amounts, pass navigation, turn clarity, explicit answer results and video loading recovery (606)"
   },
   "games/para-odasi/platform.js": {
     "sha": "9a5ec3d8009df03b7e93618acf0d7fb7628f6d81",
